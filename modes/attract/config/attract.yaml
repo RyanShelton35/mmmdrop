@@ -44,8 +44,20 @@ mode_settings:
   enable_events: restart_attract
   select_item_events: thiseventwillneverbepostedbutisnecessary
 
-#event_player:
-#  timer_end_jukebox_timer_complete: restart_attract, end_jukebox
-#  timer_select_game_type_timer_complete: show_mode_select_widget
-#  carousel_item_selected{carousel=="gamemodeselectcarousel" and item=="normal"}: restart_attract
-#  carousel_item_selected{carousel=="gamemodeselectcarousel" and item=="jukebox"}: start_jukebox
+variable_player:
+  mode_attract_started:
+    game_mode_select_variable_times_1:
+      int: 4
+      action: set_machine
+  start_finalwizard_game:
+    game_mode_select_variable_times_1:
+      int: 9
+      action: set_machine
+
+event_player:
+  timer_end_jukebox_timer_complete: restart_attract, end_jukebox
+  timer_select_game_type_timer_complete: show_mode_select_widget
+  carousel_item_selected{carousel=="gamemodeselectcarousel" and item=="normal"}: restart_attract
+  carousel_item_selected{carousel=="gamemodeselectcarousel" and item=="jukebox"}: start_jukebox
+  carousel_item_selected{carousel=="gamemodeselectcarousel" and item=="finalwizard"}: start_finalwizard_game
+  start_finalwizard_game: start
