@@ -1,118 +1,107 @@
 events:
-  game_ended: 2
-  game_started: 88
+  game_ended: 3
+  game_started: 28
 missing_switches:
-  s_captive_ball: 17
-  s_center_upper_pop: 16
-  s_coin_left: 6
-  s_coin_right: 6
-  s_inner_orbit: 16
-  s_left_flipper: 5
-  s_left_inlane: 44
-  s_left_orbit: 17
-  s_left_outlane: 6
-  s_left_ramp: 16
-  s_left_slingshot: 44
-  s_left_upper_pop: 20
-  s_pop_standup: 16
-  s_right_flipper: 5
-  s_right_inlane: 44
-  s_right_lower_pop: 1
-  s_right_orbit: 16
-  s_right_ramp: 16
-  s_service_down: 44
-  s_service_enter: 44
-  s_service_esc: 44
-  s_service_up: 44
-  s_spinner: 12
-  s_start: 21
-  s_three_bank_bottom: 12
-  s_three_bank_middle: 12
-  s_three_bank_standup: 44
-  s_three_bank_top: 16
-  s_tilt_bob: 44
-  s_top_right_flipper: 44
-  s_trough2: 5
-  s_trough3: 17
-  s_trough4: 17
-  s_trough5: 17
-  s_trough6: 44
-  s_trough_jam: 43
-  s_upper_pop_standup: 16
+  s_center_upper_pop: 3
+  s_coin_left: 14
+  s_coin_right: 14
+  s_left_flipper: 2
+  s_left_inlane: 14
+  s_left_outlane: 14
+  s_left_slingshot: 14
+  s_left_upper_pop: 10
+  s_pop_standup: 9
+  s_right_flipper: 4
+  s_right_inlane: 14
+  s_right_outlane: 14
+  s_right_slingshot: 14
+  s_service_down: 14
+  s_service_enter: 14
+  s_service_esc: 14
+  s_service_up: 14
+  s_spinner: 14
+  s_start: 4
+  s_three_bank_middle: 14
+  s_three_bank_standup: 14
+  s_three_bank_top: 14
+  s_tilt_bob: 14
+  s_top_right_flipper: 14
+  s_trough1: 5
+  s_trough2: 9
+  s_trough3: 9
+  s_trough4: 14
+  s_trough5: 14
+  s_trough6: 14
+  s_trough_jam: 14
+  s_tshirt_bottom_standup: 14
+  s_upper_pop_standup: 1
 player:
   score:
-    average: 1509435
+    average: 758747
     top:
-    - 3008880
-    - 9990
-    total: 2
+    - 3001110
+    - 28330
+    - 5550
+    - 0
+    total: 4
 shots:
-  bottom_drop: 4
-  captive_ball: 3
-  inner_loop: 2
-  left_orbit: 6
-  left_outlane: 4
-  left_ramp: 15
-  middle_drop: 4
-  pop1: 5
-  pop2: 18
-  pop3: 101
-  pop_standup: 3
-  right_orbit: 6
-  right_outlane: 3
-  right_ramp: 34
-  sabotage_right_ramp: 11
-  scoop: 26
-  skillshot_drop_targets: 1
-  skillshot_hideout_plunge: 1
-  skillshot_lower_pop: 28
-  spinner: 244
-  top_drop: 3
-  tshirt_bottom_standup: 1
-  tshirt_top_standup: 2
-  upper_pop_standup: 7
+  bottom_drop: 1
+  captive_ball: 7
+  inner_loop: 20
+  left_orbit: 22
+  left_orbit_backdoor: 1
+  left_ramp: 20
+  pop1: 1
+  pop2: 1
+  pop3: 24
+  pop_standup: 2
+  right_orbit: 18
+  right_ramp: 21
+  scoop: 16
+  skillshot_lower_pop: 6
+  upper_pop_standup: 3
 switches:
-  s_captive_ball: 3
-  s_center_upper_pop: 21
+  s_captive_ball: 7
+  s_center_upper_pop: 1
   s_coin_left: 0
   s_coin_right: 0
-  s_inner_orbit: 2
-  s_left_flipper: 30
+  s_inner_orbit: 20
+  s_left_flipper: 8
   s_left_inlane: 0
-  s_left_orbit: 13
-  s_left_outlane: 5
-  s_left_ramp: 16
+  s_left_orbit: 41
+  s_left_outlane: 0
+  s_left_ramp: 21
   s_left_slingshot: 0
-  s_left_upper_pop: 7
-  s_plunger: 72
-  s_pop_standup: 3
-  s_right_flipper: 32
+  s_left_upper_pop: 1
+  s_plunger: 27
+  s_pop_standup: 2
+  s_right_flipper: 7
   s_right_inlane: 0
-  s_right_lower_pop: 104
-  s_right_orbit: 16
-  s_right_outlane: 4
-  s_right_ramp: 36
-  s_right_slingshot: 3
-  s_scoop: 26
+  s_right_lower_pop: 24
+  s_right_orbit: 61
+  s_right_outlane: 0
+  s_right_ramp: 21
+  s_right_slingshot: 0
+  s_scoop: 16
   s_service_down: 0
   s_service_enter: 0
   s_service_esc: 0
   s_service_up: 0
-  s_spinner: 244
-  s_start: 23
-  s_three_bank_bottom: 8
-  s_three_bank_middle: 6
+  s_spinner: 0
+  s_start: 2
+  s_three_bank_bottom: 1
+  s_three_bank_middle: 0
   s_three_bank_standup: 0
-  s_three_bank_top: 5
+  s_three_bank_top: 0
   s_tilt_bob: 0
   s_top_right_flipper: 0
-  s_trough1: 20
-  s_trough2: 3
-  s_trough3: 1
-  s_trough4: 1
-  s_trough5: 2
+  s_trough1: 9
+  s_trough2: 1
+  s_trough3: 2
+  s_trough4: 0
+  s_trough5: 0
   s_trough6: 0
   s_trough_jam: 0
-  s_tshirt_bottom_standup: 3
-  s_tshirt_top_standup: 2
-  s_upper_pop_standup: 7
+  s_tshirt_bottom_standup: 0
+  s_tshirt_top_standup: 1
+  s_upper_pop_standup: 3

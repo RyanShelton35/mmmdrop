@@ -102,7 +102,18 @@ machine_vars:
     initial_value: 0
     persist: True
     value_type: int
-
+  jukebox_album_start:
+    initial_value: 1
+    persist: True
+    value_type: int
+  jukebox_blocking_flag:
+    initial_value: 0
+    persist: False
+    value_type: int
+  game_mode_select_variable_times_1:
+    initial_value: 4
+    persist: False
+    value_type: int
 
 playfields:
   playfield:
@@ -114,6 +125,7 @@ playfields:
 game:
   balls_per_game: settings.balls_per_game
   max_players: settings.max_players
+  start_game_event: start_finalwizard_game
 
 
 flippers:
@@ -270,8 +282,13 @@ modes:
   - end_mode
   - sureshot
   - match
-#  - jukebox
-#  - gamemodeselectcarousel
+  - jukebox
+  - gamemodeselectcarousel
+  - brassmonkey
+  - nosleeptilbrooklyn
+  - fightforyourright
+  - nosleeptilbrooklyn_end_mode
+  - ffyr_ball_save_end_mode
 
 
 settings:
@@ -369,6 +386,14 @@ variable_player:
     game_just_played:
       action: set_machine
       int: 1
+  mode_jukebox_started:
+    jukebox_blocking_flag:
+      action: set_machine
+      int: 1
+  mode_jukebox_stopped:
+    jukebox_blocking_flag:
+      action: set_machine
+      int: 0
 
 
 shot_profiles:
@@ -510,7 +535,7 @@ player_vars:
   makesomenoise_intro_show_variable_times_100:
     initial_value: 0
   highplainsdrifter_shots_remaining:
-    initial_value: 3
+    initial_value: 2
   makesomenoise_pops_remaining:
     initial_value: 10
   makesomenoise_spins_remaining:
@@ -628,6 +653,16 @@ player_vars:
     initial_value: 0
   highest_bonus:
     initial_value: 0
+  superpops_score:
+    initial_value: 0
+  superdrops_score:
+    initial_value: 0
+  superstandups_score:
+    initial_value: 0
+  superspins_score:
+    initial_value: 0
+  supercombos_score:
+    initial_value: 0
   wizard_blocking_flag:
     initial_value: 0
   superspins_active:
@@ -648,6 +683,45 @@ player_vars:
   active_mode_objective:
     value_type: str
     initial_value: "Hit Spinner to Charge Battery, Scoop to Start Mode"
+  chcheckitout_addaballs_earned:
+    initial_value: 0
+  bodymovin_addaballs_earned:
+    initial_value: 0
+  wizard_modes_played:
+    initial_value: 0
+  final_wizard_level:
+    initial_value: 1
+  mode_brassmonkey_score:
+    initial_value: 0
+  mode_nosleeptilbrooklyn_score:
+    initial_value: 0
+  mode_fightforyourright_score:
+    initial_value: 0
+  brassmonkey_phase:
+    initial_value: 1
+  brassmonkey_score_countdown_value:
+    initial_value: 10000
+  fightforyourright_mode_multiplier:
+    initial_value: 1
+  brassmonkey_mode_multiplier:
+    initial_value: 1
+  nosleeptilbrooklyn_mode_multiplier:
+    initial_value: 1
+  nosleeptilbrooklyn_leftorbit_counter:
+    initial_value: 1
+  nosleeptilbrooklyn_leftramp_counter:
+    initial_value: 1
+  nosleeptilbrooklyn_upper_loop_counter:
+    initial_value: 1
+  nosleeptilbrooklyn_rightramp_counter:
+    initial_value: 1
+  nosleeptilbrooklyn_rightorbit_counter:
+    initial_value: 1
+  fightforyourright_name_callouts:
+    initial_value: 0
+  ffyr_wizard_score:
+    initial_value: 0
+
 
 light_settings:
   color_correction_profiles:

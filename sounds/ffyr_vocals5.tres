@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="MPFSoundAsset" load_steps=4 format=3 uid="uid://dh1ljmwbsvphg"]
+
+[ext_resource type="Script" uid="uid://bsvo8cxf10088" path="res://addons/mpf-gmc/classes/mpf_sound_marker.gd" id="1_6u7e2"]
+[ext_resource type="Script" uid="uid://e2h352i1jeqi" path="res://addons/mpf-gmc/classes/mpf_sound.gd" id="2_5n3au"]
+[ext_resource type="AudioStream" uid="uid://bugovlktl6bhy" path="res://sounds/ffyr_vocals5.ogg" id="3_6u7e2"]
+
+[resource]
+script = ExtResource("2_5n3au")
+stream = ExtResource("3_6u7e2")
+bus = "voice"

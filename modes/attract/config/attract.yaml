@@ -35,8 +35,11 @@ mode_settings:
     - highscoremodes5
     - highscoremodes6
     - highscoremodes7
-  next_item_events: s_right_flipper_active, timer_attract_carousel_timer_complete
-  previous_item_events: s_left_flipper_active
+    - highscoresupermodes1
+    - highscoresupermodes2
+    - highscoresupermodes3
+  next_item_events: s_right_flipper_active{machine.jukebox_blocking_flag==0}, timer_attract_carousel_timer_complete
+  previous_item_events: s_left_flipper_active{machine.jukebox_blocking_flag==0}
   disable_events: mode_gamemodeselectcarousel_started
   enable_events: restart_attract
   select_item_events: thiseventwillneverbepostedbutisnecessary

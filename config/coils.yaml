@@ -48,7 +48,11 @@ coils:
     label: "Lower Right Pop Bumper"
   c_three_bank:
     number: 0804-3
-    default_pulse_ms: 23
+    default_pulse_ms: 255
+    max_hold_duration: 1s
+    max_hold_power: 1.0
+    default_pulse_power: 1.0
+    default_hold_power: 1.0
     pulse_events: reset_drop_bank
     label: "Drop Target Reset"
   c_left_upper_pop:
